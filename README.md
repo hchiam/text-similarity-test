@@ -1,6 +1,6 @@
 # Text Similarity Test (using [TensorFlow.js](https://github.com/hchiam/learning-tensorflow))
 
-![version](https://img.shields.io/github/release/hchiam/text-similarity-test)
+![version](https://img.shields.io/github/release/hchiam/text-similarity-test) (GitHub repo start date [April 20th 2020](https://github.com/hchiam/text-similarity-test/commit/64551c94a7eea9f19af33af9d094e3074b19d31e), first meaningful commit also [April 20th 2020](https://github.com/hchiam/text-similarity-test/commit/eb592325296642b92d62c26b87a8a9c2f6b66d26).)
 
 It outputs a percent similarity between two sentences.
 
